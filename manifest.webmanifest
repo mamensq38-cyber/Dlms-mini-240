@@ -1,7 +1,7 @@
 {
-  "name": "DLMS 2in 4out - YSN Audio Production",
+  "name": "DLMS 2in 4out - Konzlet Audio Production",
   "short_name": "DLMS",
-  "description": "Digital Loudspeaker Management System by YSN Audio Production",
+  "description": "Digital Loudspeaker Management System by Konzlet Audio Production",
   "start_url": "./",
   "scope": "./",
   "display": "fullscreen",
