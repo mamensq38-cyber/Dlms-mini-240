@@ -249,7 +249,7 @@ canvas{width:100%;background:var(--bg);border:1px solid var(--ln);border-radius:
       <div class="card needs"><h4>Logo alat (160&times;128)</h4>
        <canvas id="lgc" width="160" height="128" style="width:min(100%,320px);height:auto;aspect-ratio:160/128;margin:0 auto;image-rendering:auto"></canvas>
        <div class="dm" id="lgi" style="margin:6px 0"></div>
-       <div class="two"><button id="lgy">Pakai logo YSN</button><button id="lgf" type="button">Pilih gambar…</button></div>
+       <div class="two"><button id="lgy">Pakai logo kzt</button><button id="lgf" type="button">Pilih gambar…</button></div>
        <input type="file" id="lgfi" accept="image/*" hidden>
        <div class="field"><span>Penyesuaian</span><select id="lgm"><option value="contain">Muat (tanpa potong)</option><option value="cover">Penuh (dipotong)</option></select></div>
        <div class="two"><button id="lg1" class="pri">Kirim: Boot</button><button id="lg2" class="pri">Kirim: Standby</button></div>
@@ -706,7 +706,7 @@ function buildLogo(){
  $('#lg1').onclick=()=>lgSend(1);$('#lg2').onclick=()=>lgSend(2);$('#lg3').onclick=()=>lgSend(3);
  $('#lgr').onclick=async()=>{if(!await modal({title:'Kembalikan logo bawaan?',msg:'Logo kustom boot dan standby dihapus dari alat.',ok:'Reset',danger:true}))return;
   try{const r=await gcmd([0x23,3]);toast(r[1]===0?'Logo kembali ke bawaan':ERR[r[1]]||'Gagal');await gcmd([0x13],2500).catch(()=>{})}catch(e){toast(e.message)}};
- lgDraw();lgLoad('logo-ysn.webp')}
+ lgDraw();lgLoad('logo-kzt.webp')}
 
 /* ---------- PASSWORD APLIKASI ---------- */
 const PW={
